@@ -1,0 +1,78 @@
+2026-07-05 21:25:15,801 [INFO] ===== Memulai Pipeline Untuk mengecek CRS ====
+2026-07-05 21:25:15,801 [INFO] Layer Jalan A memiliki fitur.
+2026-07-05 21:25:15,802 [INFO] Layer Sungai B memiliki fitur.
+2026-07-05 21:25:15,803 [INFO] Layer Bangunan C memiliki fitur.
+2026-07-05 21:25:15,804 [INFO] Layer Jalan D memiliki fitur.
+2026-07-05 21:25:15,805 [INFO] Layer Sungai E memiliki fitur.
+2026-07-05 21:25:15,805 [INFO] Layer Bangunan F memiliki fitur.
+2026-07-05 21:25:15,806 [INFO] Layer Jalan G memiliki fitur.
+2026-07-05 21:25:15,806 [INFO] Layer Sungai H memiliki fitur.
+2026-07-05 21:25:15,807 [INFO] Layer Bangunan I memiliki fitur.
+2026-07-05 21:25:15,807 [INFO] Layer Jalan J memiliki fitur.
+2026-07-05 21:25:15,808 [INFO] Layer Sungai K memiliki fitur.
+2026-07-05 21:25:15,809 [INFO] Layer Bangunan L memiliki fitur.
+2026-07-05 21:25:15,809 [INFO] Layer Jalan M memiliki fitur.
+2026-07-05 21:25:15,809 [INFO] Layer Sungai N memiliki fitur.
+2026-07-05 21:25:15,809 [INFO] Layer Bangunan O memiliki fitur.
+2026-07-05 21:25:15,810 [INFO] Layer Jalan P memiliki fitur.
+2026-07-05 21:25:15,810 [INFO] Layer Sungai Q memiliki fitur.
+2026-07-05 21:25:15,810 [INFO] Layer Bangunan R memiliki fitur.
+2026-07-05 21:25:15,810 [INFO] Layer Jalan S memiliki fitur.
+2026-07-05 21:25:15,811 [INFO] Layer Sungai T memiliki fitur.
+2026-07-05 21:25:15,811 [INFO] Layer Bangunan U memiliki fitur.
+2026-07-05 21:25:15,811 [INFO] Layer Jalan V memiliki fitur.
+2026-07-05 21:25:15,812 [INFO] Layer Sungai W memiliki fitur.
+2026-07-05 21:25:15,812 [INFO] Layer Bangunan X memiliki fitur.
+2026-07-05 21:26:04,925 [INFO] ===== Memulai Pipeline Untuk mengecek CRS ====
+2026-07-05 21:26:24,503 [INFO] Mulai
+2026-07-05 21:27:16,862 [INFO] ===== Memulai Pipeline Untuk mengecek CRS ====
+2026-07-05 21:27:25,883 [INFO] ===== Memulai Pipeline Untuk mengecek CRS ====
+2026-07-05 21:27:25,883 [INFO] Layer {'layer': 'Jalan A', 'feature': 1200} memiliki 1200 fitur.
+2026-07-05 21:27:25,884 [INFO] Layer {'layer': 'Sungai B', 'feature': 560} memiliki 560 fitur.
+2026-07-05 21:27:25,884 [WARNING] Layer {'layer': 'Bangunan C', 'feature': 0} tidak memiliki fitur.
+2026-07-05 21:27:25,884 [INFO] Layer {'layer': 'Jalan D', 'feature': 1200} memiliki 1200 fitur.
+2026-07-05 21:27:25,884 [INFO] Layer {'layer': 'Sungai E', 'feature': 560} memiliki 560 fitur.
+2026-07-05 21:27:25,885 [WARNING] Layer {'layer': 'Bangunan F', 'feature': 0} tidak memiliki fitur.
+2026-07-05 21:27:25,886 [INFO] Layer {'layer': 'Jalan G', 'feature': 1200} memiliki 1200 fitur.
+2026-07-05 21:27:25,886 [INFO] Layer {'layer': 'Sungai H', 'feature': 560} memiliki 560 fitur.
+2026-07-05 21:27:25,886 [WARNING] Layer {'layer': 'Bangunan I', 'feature': 0} tidak memiliki fitur.
+2026-07-05 21:27:25,886 [INFO] Layer {'layer': 'Jalan J', 'feature': 1200} memiliki 1200 fitur.
+2026-07-05 21:27:25,887 [INFO] Layer {'layer': 'Sungai K', 'feature': 560} memiliki 560 fitur.
+2026-07-05 21:27:25,887 [WARNING] Layer {'layer': 'Bangunan L', 'feature': 0} tidak memiliki fitur.
+2026-07-05 21:27:25,888 [INFO] Layer {'layer': 'Jalan M', 'feature': 1200} memiliki 1200 fitur.
+2026-07-05 21:27:25,888 [INFO] Layer {'layer': 'Sungai N', 'feature': 560} memiliki 560 fitur.
+2026-07-05 21:27:25,889 [WARNING] Layer {'layer': 'Bangunan O', 'feature': 0} tidak memiliki fitur.
+2026-07-05 21:27:25,889 [INFO] Layer {'layer': 'Jalan P', 'feature': 1200} memiliki 1200 fitur.
+2026-07-05 21:27:25,889 [INFO] Layer {'layer': 'Sungai Q', 'feature': 560} memiliki 560 fitur.
+2026-07-05 21:27:25,890 [WARNING] Layer {'layer': 'Bangunan R', 'feature': 0} tidak memiliki fitur.
+2026-07-05 21:27:25,890 [INFO] Layer {'layer': 'Jalan S', 'feature': 1200} memiliki 1200 fitur.
+2026-07-05 21:27:25,890 [INFO] Layer {'layer': 'Sungai T', 'feature': 560} memiliki 560 fitur.
+2026-07-05 21:27:25,891 [WARNING] Layer {'layer': 'Bangunan U', 'feature': 0} tidak memiliki fitur.
+2026-07-05 21:27:25,891 [INFO] Layer {'layer': 'Jalan V', 'feature': 1200} memiliki 1200 fitur.
+2026-07-05 21:27:25,892 [INFO] Layer {'layer': 'Sungai W', 'feature': 560} memiliki 560 fitur.
+2026-07-05 21:27:25,892 [WARNING] Layer {'layer': 'Bangunan X', 'feature': 0} tidak memiliki fitur.
+2026-07-05 21:51:38,047 [INFO] ===== Memulai Pipeline Untuk mengecek CRS ====
+2026-07-05 21:51:38,048 [INFO] Layer {'layer': 'Jalan A', 'feature': 1200} memiliki 1200 fitur.
+2026-07-05 21:51:38,048 [INFO] Layer {'layer': 'Sungai B', 'feature': 560} memiliki 560 fitur.
+2026-07-05 21:51:38,048 [WARNING] Layer {'layer': 'Bangunan C', 'feature': 0} tidak memiliki fitur.
+2026-07-05 21:51:38,048 [INFO] Layer {'layer': 'Jalan D', 'feature': 1200} memiliki 1200 fitur.
+2026-07-05 21:51:38,048 [INFO] Layer {'layer': 'Sungai E', 'feature': 560} memiliki 560 fitur.
+2026-07-05 21:51:38,049 [WARNING] Layer {'layer': 'Bangunan F', 'feature': 0} tidak memiliki fitur.
+2026-07-05 21:51:38,049 [INFO] Layer {'layer': 'Jalan G', 'feature': 1200} memiliki 1200 fitur.
+2026-07-05 21:51:38,049 [INFO] Layer {'layer': 'Sungai H', 'feature': 560} memiliki 560 fitur.
+2026-07-05 21:51:38,049 [WARNING] Layer {'layer': 'Bangunan I', 'feature': 0} tidak memiliki fitur.
+2026-07-05 21:51:38,049 [INFO] Layer {'layer': 'Jalan J', 'feature': 1200} memiliki 1200 fitur.
+2026-07-05 21:51:38,049 [INFO] Layer {'layer': 'Sungai K', 'feature': 560} memiliki 560 fitur.
+2026-07-05 21:51:38,050 [WARNING] Layer {'layer': 'Bangunan L', 'feature': 0} tidak memiliki fitur.
+2026-07-05 21:51:38,050 [INFO] Layer {'layer': 'Jalan M', 'feature': 1200} memiliki 1200 fitur.
+2026-07-05 21:51:38,050 [INFO] Layer {'layer': 'Sungai N', 'feature': 560} memiliki 560 fitur.
+2026-07-05 21:51:38,050 [WARNING] Layer {'layer': 'Bangunan O', 'feature': 0} tidak memiliki fitur.
+2026-07-05 21:51:38,050 [INFO] Layer {'layer': 'Jalan P', 'feature': 1200} memiliki 1200 fitur.
+2026-07-05 21:51:38,050 [INFO] Layer {'layer': 'Sungai Q', 'feature': 560} memiliki 560 fitur.
+2026-07-05 21:51:38,051 [WARNING] Layer {'layer': 'Bangunan R', 'feature': 0} tidak memiliki fitur.
+2026-07-05 21:51:38,051 [INFO] Layer {'layer': 'Jalan S', 'feature': 1200} memiliki 1200 fitur.
+2026-07-05 21:51:38,051 [INFO] Layer {'layer': 'Sungai T', 'feature': 560} memiliki 560 fitur.
+2026-07-05 21:51:38,051 [WARNING] Layer {'layer': 'Bangunan U', 'feature': 0} tidak memiliki fitur.
+2026-07-05 21:51:38,051 [INFO] Layer {'layer': 'Jalan V', 'feature': 1200} memiliki 1200 fitur.
+2026-07-05 21:51:38,051 [INFO] Layer {'layer': 'Sungai W', 'feature': 560} memiliki 560 fitur.
+2026-07-05 21:51:38,051 [WARNING] Layer {'layer': 'Bangunan X', 'feature': 0} tidak memiliki fitur.

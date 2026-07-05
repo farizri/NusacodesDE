@@ -1,0 +1,13 @@
+1. OLTP (Online Transaction Processing)
+
+Dalam dunia data engineering, istilah ini disebut sebagai
+sistem yang mengolah data - data transaksi
+
+Ini biasanya digunakan dalam transaksi harian, misalkan e-commerce atau
+operasional coffeeshop menggunakan aplikasi kasir online
+digunakan untuk melihat misalkan menu apa saja yang kurang diminati (berdasarkan nilai transaksi)
+
+2. OLAP (Online Analytical Processing)
+
+dalam dunia data engineering istilah ini disebut untuk melakukan pengambilan keputusan by data historis
+semisal di kota bandung di bulan juni 2024, bagaimana pendapatan indomie di indomaret wilayah badnung barat

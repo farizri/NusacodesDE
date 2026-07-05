@@ -1,0 +1,17 @@
+# Latihan Buat Docker (Tujuannya memahami kontainer didalam docker)//
+# Gini caranya bro ngebuat postgres dan alpine
+
+# Menjalankan version sesuai dengan
+version : '3.8'
+services: 
+  database_server :
+    image : postgres:15-alpine
+    restart :  always
+    environment :
+      - POSTGRES_USER=fariz
+      - POSTGRES_PASSWORD=fariz123
+      - POSTGRES_DB=gis_project
+    ports :
+      - "5433:5432"
+
+  
